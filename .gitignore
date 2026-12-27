@@ -1,0 +1,6 @@
+build/
+*.o
+*.elf
+*.sav
+__pycache__/
+*.pyc
